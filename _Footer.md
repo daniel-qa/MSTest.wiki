@@ -1,1 +1,1 @@
-* [觀念]()
+* [觀念](https://github.com/daniel-qa/MSTest/wiki/%E8%A7%80%E5%BF%B5)
